@@ -1,0 +1,12 @@
+black
+selenium==4.24.0
+webdriver_manager==4.0.2
+tiktoken==0.7.0
+PyYAML==6.0.2
+rapidfuzz==3.13.0
+undetected-chromedriver==3.5.5
+setuptools==79.0.0
+pandas==2.2.3
+openpyxl==3.1.5
+rapidfuzz==3.13.0
+pillow==11.2.1

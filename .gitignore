@@ -1,0 +1,12 @@
+.venv
+# Ignore all below mentioned extension files in the root directory:
+# *.py
+# *.txt
+*.xlsx
+# Except for:
+!main.py
+# requirements.txt
+secrets.yml
+data
+*.pyc
+config.yml
